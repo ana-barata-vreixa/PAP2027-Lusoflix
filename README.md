@@ -10,7 +10,7 @@ O projeto é uma plataforma de streaming chamada Lusoflix, desenvolvida para per
 O projeto utiliza HTML, CSS, JavaScript e Bootstrap na interface, PHP no servidor e MySQL como base de dados, com o objetivo de proporcionar uma experiência simples, intuitiva e responsiva em computadores, tablets e telemóveis.
 
 
-## Objetivos- 
+## Objetivos
 - Desenvolver uma plataforma de streaming com um design moderno e intuitivo.
 - Criar um catálogo organizado de filmes e séries.
 - Implementar um sistema de pesquisa de conteúdos e filtros por género.
